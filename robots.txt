@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aarr84049-hub.github.io/ar-auto-shop/sitemap.xml
